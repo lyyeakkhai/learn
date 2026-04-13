@@ -1,0 +1,40 @@
+# dependencies
+**/node_modules/
+
+# Next.js
+**/.next/
+**/out/
+
+# build outputs
+**/dist/
+**/build/
+**/coverage/
+**/.nyc_output/
+
+# logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# env files
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# misc
+*.pem
+*.tsbuildinfo
+.vercel
+.tmp
+.temp
